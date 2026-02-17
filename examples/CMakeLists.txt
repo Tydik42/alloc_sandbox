@@ -1,0 +1,2 @@
+add_executable(threadpool_test test_threadpool.cpp)
+target_link_libraries(threadpool_test PRIVATE threadpool)
